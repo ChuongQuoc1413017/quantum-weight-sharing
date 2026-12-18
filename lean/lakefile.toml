@@ -1,0 +1,19 @@
+name = "qcat-proofs"
+defaultTargets = ["Qcat", "QcatSharing", "QcatAverage", "QcatFinite"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.37.0"
+
+[[lean_lib]]
+name = "Qcat"
+
+[[lean_lib]]
+name = "QcatSharing"
+
+[[lean_lib]]
+name = "QcatAverage"
+
+[[lean_lib]]
+name = "QcatFinite"
