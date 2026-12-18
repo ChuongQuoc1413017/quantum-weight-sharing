@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Created on Thursday Dec 17, 2026
+Created on Friday Sep 18, 2026
 
 Morphisms of the category CPTP: quantum channels between quantum-classical systems, stored as Kraus operators
     - f >> g (first f, then g), f @ g (side by side), f.direct_sum(g), copair(f, g): A + B -> C

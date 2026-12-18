@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Created on Thursday Dec 17, 2026
+Created on Friday Sep 18, 2026
 
 Objects of the category CPTP: finite-dimensional quantum-classical systems
     A system is a block-diagonal matrix algebra A = M_{d_1} + ... + M_{d_k} (+ = direct sum)

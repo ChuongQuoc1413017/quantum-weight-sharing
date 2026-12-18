@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Created on Thursday Dec 17, 2026
+Created on Friday Sep 18, 2026
 
 Training of parametric channels: prediction Tr(O f(theta)(rho)), mean squared error, Adam, exact parameter-shift gradients
 """

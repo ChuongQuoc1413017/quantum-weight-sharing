@@ -2,7 +2,7 @@
 """
 Qcat: quantum categorical deep learning using NumPy
 
-Created on Thursday Dec 17, 2026
+Created on Friday Sep 18, 2026
     - Qcat.Qobject  : quantum-classical systems (objects)
     - Qcat.Qchannel : quantum channels (morphisms), no-broadcasting
     - Qcat.Qpara    : parametric channels, weight tying (2-morphisms), quantum weights

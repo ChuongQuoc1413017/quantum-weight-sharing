@@ -1,5 +1,5 @@
 /-
-Created on Thursday Dec 17, 2026
+Created on Friday Sep 18, 2026
 
 Machine-checked parts of Equivariant_Sharing.md. Everything is stated on Choi matrices.
   dephasing covariance of a channel A -> B with Choi matrix N : (D_A @ 1) N = (1 @ D_B) N

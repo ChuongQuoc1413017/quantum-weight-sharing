@@ -1,5 +1,5 @@
 /-
-Created on Thursday Dec 17, 2026
+Created on Friday Sep 18, 2026
 
 The sharing theorem (Weight_Tying_Theorem.md, Theorem 1) and its symmetric version (Equivariant_Sharing.md, Theorem 8)
 Proof without entropies: orthogonal increments in the Hilbert-Schmidt norm and an explicit measurement

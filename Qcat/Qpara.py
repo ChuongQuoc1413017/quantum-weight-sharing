@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Created on Thursday Dec 17, 2026
+Created on Friday Sep 18, 2026
 
 Parametric morphisms: the quantum version of the 2-category Para of categorical deep learning
     Para        : classical parameters, a family of channels f(theta): A -> B (every variational circuit is one)

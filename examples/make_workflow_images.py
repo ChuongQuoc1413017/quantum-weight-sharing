@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Created on Thursday Dec 17, 2026
+Created on Friday Sep 18, 2026
 
 Workflow images of the example notebooks, drawn like a journal figure
     run from the examples/ folder:  python make_workflow_images.py

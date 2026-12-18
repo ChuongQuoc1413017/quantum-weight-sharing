@@ -1,5 +1,5 @@
 /-
-Created on Thursday Dec 17, 2026
+Created on Friday Sep 18, 2026
 
 Equivariant_Sharing.md: Theorem 1 (optimality of the average), Corollary 2 (no group), Theorem 4 (price of equivariant sharing),
 Theorem 6 (exact value)

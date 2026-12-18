@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Created on Thursday Dec 17, 2026
+Created on Friday Sep 18, 2026
 
 Monad algebras in CPTP: symmetries of quantum neural networks, and more than symmetries
     For a finite monoid M the functor T(A) = Classical(|M|) @ A is a monad (unit: insert e, multiplication: M x M -> M)

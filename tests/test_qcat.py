@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Created on Thursday Dec 17, 2026
+Created on Friday Sep 18, 2026
 
 Qcat: channels, parametric morphisms, algebras, folds, architectures (against closed forms and independent circuits)
     run from the project folder:  python -m pytest tests

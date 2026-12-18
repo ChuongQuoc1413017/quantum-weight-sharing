@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Created on Thursday Dec 17, 2026
+Created on Friday Sep 18, 2026
 
 How well can one copy of a quantum weight be used n times? (theorems and proofs: Weight_Tying_Theorem.md)
     layer        : QuantumPara V, P @ A -> B, its normalized Choi state J_V lives on P' @ A' @ B

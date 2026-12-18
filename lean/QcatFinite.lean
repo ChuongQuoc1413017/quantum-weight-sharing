@@ -1,5 +1,5 @@
 /-
-Created on Friday Dec 18, 2026
+Created on Friday Sep 18, 2026
 
 Corollary 10 of the paper with the finite-use bound: every device that is symmetric at every use has average error
 at least 1 - betaBound p - (1 - 1/p)/sqrt n on the layers V_p.

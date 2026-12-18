@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Created on Thursday Dec 17, 2026
+Created on Friday Sep 18, 2026
 
 (Co)algebras of endofunctors of CPTP: recurrent, recursive and stateful quantum neural networks
     - list functor  F(S) = 1 + A @ S : an algebra [r0, r1] is an initial memory and a recurrent cell A @ S -> S,

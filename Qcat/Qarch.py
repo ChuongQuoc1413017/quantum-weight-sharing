@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Created on Thursday Dec 17, 2026
+Created on Friday Sep 18, 2026
 
 Quantum neural network architectures as (co)algebras: one class, three ingredients
     raw circuit  : the circuit of the literature, written gate by gate, every gate with its own parameter
